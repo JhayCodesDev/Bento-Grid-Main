@@ -34,8 +34,8 @@ Users should be able to:
 
 ### Screenshot
 
-![desktop design](./Screenshot%202025-09-19%20at%2023-38-40%20Frontend%20Mentor%20Bento%20grid.png)
-![mobile design](./Screenshot%202025-09-19%20at%2023-39-06%20Frontend%20Mentor%20Bento%20grid.png)
+![desktop design](./Screenshot%202025-09-19%20at%2023-52-52%20Frontend%20Mentor%20Bento%20grid.png)
+![mobile design](./Screenshot%202025-09-19%20at%2023-53-10%20Frontend%20Mentor%20Bento%20grid.png)
 
 ### Links
 
